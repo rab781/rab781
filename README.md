@@ -9,7 +9,7 @@ I'm an Information Systems undergraduate at Universitas Jember, Indonesia (GPA 3
 
 **I'm open to internships** in AI engineering, data science, data analysis and machine learning.
 
-[Portfolio](https://portofolio-web-black.vercel.app) | [LinkedIn](https://www.linkedin.com/in/mohammadraihanrabbani/) | [raihanrabbani199@gmail.com](mailto:raihanrabbani199@gmail.com?subject=Internship%20Opportunity)
+[Portfolio](https://mohammad-raihan-rabbani.vercel.app) | [LinkedIn](https://www.linkedin.com/in/mohammadraihanrabbani/) | [raihanrabbani199@gmail.com](mailto:raihanrabbani199@gmail.com?subject=Internship%20Opportunity)
 
 ## My 2026 on GitHub
 
@@ -123,8 +123,3 @@ I used AI coding assistants on several of these projects, including RabTradebot 
   </td>
 </tr>
 </table>
-
-## Live stats
-
-[![GitHub stats for rab781](https://github-readme-stats.vercel.app/api?username=rab781&show_icons=true&hide_border=true&bg_color=00000000&title_color=e8590c&icon_color=2fa866&text_color=7d8590)](https://github.com/rab781)
-[![Most used languages](https://github-readme-stats.vercel.app/api/top-langs?username=rab781&layout=compact&hide_border=true&bg_color=00000000&title_color=e8590c&text_color=7d8590)](https://github.com/rab781?tab=repositories)
