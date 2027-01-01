@@ -1,62 +1,125 @@
-# Mohammad Raihan Rabbani
+<h1>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
+    <img alt="Mohammad Raihan Rabbani. I build AI models and the apps that put them to use." src="assets/banner.svg" width="100%">
+  </picture>
+</h1>
 
-IT Student • Aspiring Software Developer • [![Open for Internship Opportunities](https://img.shields.io/badge/Status-Open_for_Internship-success?style=for-the-badge)](mailto:raihanrabbani199@gmail.com?subject=Internship%20Opportunity "Email me about internship opportunities")
+I'm an Information Systems undergraduate at Universitas Jember, Indonesia (GPA 3.89 / 4.00), working toward a career in AI engineering and data science. At the university's Artificial Intelligence Laboratory I head the practicum assistant division, coordinating lab sessions for 16 courses including Machine Learning, Deep Learning and Data Mining.
 
-## About Me
+**I'm open to internships** in AI engineering, data science, data analysis and machine learning.
 
-I am an IT student actively seeking internship opportunities to apply and expand my technical skills in a professional environment. I have hands-on experience in full-stack development and am continuously learning modern web technologies.
+[Portfolio](https://mohammad-raihan-rabbani.vercel.app) | [LinkedIn](https://www.linkedin.com/in/mohammadraihanrabbani/) | [raihanrabbani199@gmail.com](mailto:raihanrabbani199@gmail.com?subject=Internship%20Opportunity)
 
-**Current Status:** IT Student  
-**Location:** Indonesia  
-**Focus:** `AI Engineer` • `Data Scientist` • `Data Analyst` • `Machine Learning Engineer`
+## My 2026 on GitHub
 
-**Availability:** [![Open for Internship Opportunities](https://img.shields.io/badge/Status-Open_for_Internship-success?style=for-the-badge)](mailto:raihanrabbani199@gmail.com?subject=Internship%20Opportunity "Email me about internship opportunities")
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/recap-2026-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/recap-2026-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/recap-2026-dark.svg">
+  <img alt="2026 recap: 1,174 commits, 410 pull requests merged, 125 active days, 20 repositories. March (331 commits) and December (309) were the busiest months. RabTradebot received the most commits (266), then the portfolio website (223) and Trip Planner (202)." src="assets/recap-2026-light.svg" width="100%">
+</picture>
 
-## Technical Skills
+| When | What I worked on |
+| --- | --- |
+| January | Started [Trip Planner](https://github.com/rab781/trip-planner) and prepared [WIB Fish Farm](https://github.com/rab781/WIB-FISH-FARM-website), my online fish store, for deployment |
+| February | Built the first versions of [Auto-Clip](https://github.com/rab781/Auto-Clip) and [SIMT Kompetisi Explorer](https://github.com/rab781/SIMT-Kompetisi-Explorer) |
+| March | My busiest month: added a live trading engine, risk monitoring and a GRU prediction model to [RabTradebot](https://github.com/rab781/RabTradebot) |
+| June | Launched [BakoBot](https://github.com/rab781/BakoBot) and published a [YOLOv8 leaf disease detector](https://github.com/rab781/Project-Comvis) |
+| August | Gave RabTradebot a real-time web dashboard and a market data research pipeline |
+| December | Redesigned Trip Planner, added exchange-side stop losses to RabTradebot, and built [BOLARAb](https://github.com/rab781/BOLARAb), a football schedule and match viewer |
 
-**Programming Languages**  
-[![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://www.python.org/ "Visit Python official website") [![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/ "Visit PHP official website") [![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/ "Visit C# documentation") [![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript "Visit JavaScript documentation") [![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML "Visit HTML documentation") [![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS "Visit CSS documentation")
+<sub>Counted from commits on default branches between 1 January and 31 December 2026, merge commits and private repositories included.</sub>
 
-**Frameworks & Technologies**  
-[![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com/ "Visit Laravel official website") [![React.js](https://img.shields.io/badge/React.js-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)](https://react.dev/ "Visit React.js official website") [![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/ "Visit Next.js official website")
+## What I've built
 
-**Development**  
-`Full-stack Development` • `E-commerce Systems` • `API Integration` • `Bot Development`
+### AI and data
 
-## Featured Projects
+**[Coffee Leaf Disease Classification](https://github.com/rab781/Deteksi-Daun-kopi)**<br>
+Compared 7 CNN architectures on 6,277 leaf images. EfficientNetB0 came out best with 0.90 accuracy on 628 held-out test images.<br>
+`Python` `TensorFlow` `Keras` `scikit-learn`
 
-### [WIB Fish Farm](https://github.com/rab781/wib-fish-farm "View WIB Fish Farm repository on GitHub")
-E-commerce platform for online fish trading with single vendor management system.  
-**Tech Stack:** `Laravel` • `PHP` • `JavaScript` • `HTML` • `CSS`
-**Key Achievement:** Independently developed full-featured e-commerce platform demonstrating full-stack capabilities
+**[Bitter Gourd Leaf Disease Detection](https://github.com/rab781/Project-Comvis)**<br>
+Fine-tuned YOLOv8n to find and label 9 leaf conditions, reaching 0.90 mAP50 on 196 validation images.<br>
+`Python` `YOLOv8` `PyTorch`
 
-### [RabTradeBot](https://github.com/rab781/rabtradebot "View RabTradeBot repository on GitHub")
-Telegram bot for trading signals with automated analysis.  
-**Tech Stack:** `Python` • `Telegram Bot API`
-**Status:** Active development
+**[SIMT Kompetisi Explorer](https://github.com/rab781/SIMT-Kompetisi-Explorer)**<br>
+Collects student competition data from a government portal with a scraper that can resume, then serves it through a searchable REST API and a 5-page dashboard.<br>
+`Python` `FastAPI` `SQLAlchemy` `Streamlit`
 
-### [Portfolio Website](https://github.com/rab781/portfolio "View Portfolio repository on GitHub")
-Personal portfolio showcasing projects and technical skills.  
-**Tech Stack:** `HTML` • `CSS` • `JavaScript` (upgrading to `React.js` • `Next.js`)
+### Bots and automation
 
-## Professional Goals
+**[RabTradebot](https://github.com/rab781/RabTradebot)**<br>
+A Telegram bot for crypto trading signals, with market analysis, backtesting, paper trading and live trading with stop losses.<br>
+`TypeScript` `Telegraf` `Prisma` `TensorFlow.js` `Binance API`
 
-- Secure an internship position at a technology company
-- Master React.js and Next.js for modern web development
-- Contribute to open-source projects
-- Expand portfolio with impactful projects
+**[Auto-Clip](https://github.com/rab781/Auto-Clip)**<br>
+Turns long YouTube videos into vertical clips: it transcribes the audio, asks an LLM to pick the best moments, then adds word-by-word captions.<br>
+`Python` `faster-whisper` `DeepSeek-V3` `FFmpeg`
 
-## Contact
+**[BakoBot](https://github.com/rab781/BakoBot)**<br>
+Sends daily East Java commodity prices over Telegram for the region each user picks, and compares prices between regions.<br>
+`Python` `pandas` `SQLAlchemy` `APScheduler`
 
-You can reach me directly at `raihanrabbani199@gmail.com` or through the links below:
+### Web apps
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raihanrabbani199@gmail.com?subject=Internship%20Opportunity "Send an email regarding an internship")
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammadraihanrabbani/ "Visit my LinkedIn profile")
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rab781 "Visit my GitHub profile")
+**[Trip Planner](https://github.com/rab781/trip-planner)**<br>
+Orders destinations by distance, builds a day-by-day itinerary on a map, and estimates the ticket, food and transport budget.<br>
+`Laravel` `React` `Inertia` `Leaflet`
 
----
+**[Portfolio website](https://github.com/rab781/Portofolio-web)**<br>
+My case studies, experience and certificates, with a working contact form.<br>
+`Next.js` `TypeScript` `Tailwind CSS`
 
-## GitHub Stats
+I used AI coding assistants on several of these projects, including RabTradebot and Auto-Clip.
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rab781&theme=radical)](https://github.com/rab781 "View GitHub profile")
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs?username=rab781&layout=compact&theme=radical&cache_seconds=86400)](https://github.com/rab781?tab=repositories "View GitHub repositories")
+## Technical skills
+
+<table>
+<tr>
+  <th align="left" scope="row">Languages</th>
+  <td>
+    <img alt="Python" src="https://img.shields.io/badge/Python-1E2A26?style=flat-square&amp;logo=python&amp;logoColor=FF7A33">
+    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1E2A26?style=flat-square&amp;logo=typescript&amp;logoColor=FF7A33">
+    <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1E2A26?style=flat-square&amp;logo=javascript&amp;logoColor=FF7A33">
+    <img alt="PHP" src="https://img.shields.io/badge/PHP-1E2A26?style=flat-square&amp;logo=php&amp;logoColor=FF7A33">
+    <img alt="SQL" src="https://img.shields.io/badge/SQL-1E2A26?style=flat-square">
+    <img alt="C#" src="https://img.shields.io/badge/C%23-1E2A26?style=flat-square">
+  </td>
+</tr>
+<tr>
+  <th align="left" scope="row">AI and data</th>
+  <td>
+    <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-1E2A26?style=flat-square&amp;logo=tensorflow&amp;logoColor=FF7A33">
+    <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-1E2A26?style=flat-square&amp;logo=pytorch&amp;logoColor=FF7A33">
+    <img alt="YOLOv8" src="https://img.shields.io/badge/YOLOv8-1E2A26?style=flat-square">
+    <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-1E2A26?style=flat-square&amp;logo=opencv&amp;logoColor=FF7A33">
+    <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-1E2A26?style=flat-square&amp;logo=scikitlearn&amp;logoColor=FF7A33">
+    <img alt="pandas" src="https://img.shields.io/badge/pandas-1E2A26?style=flat-square&amp;logo=pandas&amp;logoColor=FF7A33">
+    <img alt="NumPy" src="https://img.shields.io/badge/NumPy-1E2A26?style=flat-square&amp;logo=numpy&amp;logoColor=FF7A33">
+    <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-1E2A26?style=flat-square&amp;logo=streamlit&amp;logoColor=FF7A33">
+    <img alt="Plotly" src="https://img.shields.io/badge/Plotly-1E2A26?style=flat-square&amp;logo=plotly&amp;logoColor=FF7A33">
+  </td>
+</tr>
+<tr>
+  <th align="left" scope="row">Web</th>
+  <td>
+    <img alt="Next.js" src="https://img.shields.io/badge/Next.js-1E2A26?style=flat-square&amp;logo=nextdotjs&amp;logoColor=FF7A33">
+    <img alt="React" src="https://img.shields.io/badge/React-1E2A26?style=flat-square&amp;logo=react&amp;logoColor=FF7A33">
+    <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-1E2A26?style=flat-square&amp;logo=tailwindcss&amp;logoColor=FF7A33">
+    <img alt="Laravel" src="https://img.shields.io/badge/Laravel-1E2A26?style=flat-square&amp;logo=laravel&amp;logoColor=FF7A33">
+    <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-1E2A26?style=flat-square&amp;logo=fastapi&amp;logoColor=FF7A33">
+  </td>
+</tr>
+<tr>
+  <th align="left" scope="row">Data stores and tools</th>
+  <td>
+    <img alt="SQLite" src="https://img.shields.io/badge/SQLite-1E2A26?style=flat-square&amp;logo=sqlite&amp;logoColor=FF7A33">
+    <img alt="Prisma" src="https://img.shields.io/badge/Prisma-1E2A26?style=flat-square&amp;logo=prisma&amp;logoColor=FF7A33">
+    <img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-1E2A26?style=flat-square&amp;logo=sqlalchemy&amp;logoColor=FF7A33">
+    <img alt="Docker" src="https://img.shields.io/badge/Docker-1E2A26?style=flat-square&amp;logo=docker&amp;logoColor=FF7A33">
+    <img alt="Git" src="https://img.shields.io/badge/Git-1E2A26?style=flat-square&amp;logo=git&amp;logoColor=FF7A33">
+    <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-1E2A26?style=flat-square&amp;logo=jupyter&amp;logoColor=FF7A33">
+  </td>
+</tr>
+</table>
